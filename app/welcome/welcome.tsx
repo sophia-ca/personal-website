@@ -12,7 +12,7 @@ export function Welcome() {
             </p>
             <a
           className="App-link"
-          href="https://twitter.com/sopsoapu"
+          href="https://github.com/sophia-ca"
           target="_blank"
         >
           awesome link

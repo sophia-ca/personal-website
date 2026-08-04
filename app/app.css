@@ -7,9 +7,33 @@
 
 html,
 body {
-  @apply bg-white dark:bg-pink-200 text-black dark:text-gray-900;
+  @apply bg-white dark:bg-pink-100 text-black dark:text-gray-900;
 
   @media (prefers-color-scheme: dark) {
     color-scheme: dark;
   }
 }
+h1 {
+  margin: 0;
+  padding: 20px 20px;
+  color: #000000;
+ 
+}
+
+p {
+  margin: 0;
+  padding: 20px;
+}
+nav {
+  list-style-type: square;
+  display: flex;
+  justify-content: flex-end;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 20px;
+}
+
+link {
+  padding: 0 20px;
+}
+
